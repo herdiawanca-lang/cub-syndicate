@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f7f5f2;
+  color: #111;
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-bebas);
+  letter-spacing: 0.03em;
+}
+
+.section {
+  padding: 90px 24px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+button {
+  transition: 0.3s;
+  pointer-events: auto;
+}
+
+button:active {
+  transform: scale(0.96);
+}
