@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy": "npx vercel --prod",
+    "devloy": "npm run deploy"
   },
   "dependencies": {
     "@fontsource/bebas-neue": "^5.2.7",

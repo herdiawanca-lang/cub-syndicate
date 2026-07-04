@@ -1,8 +1,15 @@
 export default function Hero() {
   return (
     <section className="relative z-0 h-screen overflow-hidden">
-      <video autoPlay muted loop playsInline className="pointer-events-none absolute inset-0 h-full w-full object-cover">
-        <source src="/hero.mp4" type="video/mp4" />
+      <video
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+        className="absolute inset-0 w-full h-full object-cover"
+      >
+        <source src="/video/hero.mp4" type="video/mp4" />
       </video>
       <div className="pointer-events-none absolute inset-0 bg-black/60" />
       <div className="relative flex h-full items-end px-6 pb-24 text-white sm:px-8">
